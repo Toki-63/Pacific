@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+@import "tailwindcss";
+
+h1,h2,h3,h4,h5,h6{
+    font-weight: bold;
+}
+
+p{
+    color: #676767;
+}
+
+    
+@theme {
+  --breakpoint-*: initial;
+  --breakpoint-sm: 576px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 992px;
+  --breakpoint-xl: 1170px;
+  --font-Open-sans: "Open Sans", sans-serif;
+  --color-prime: #89D32A;
+  --color-head: #313131;
+  --color-para: #676767
+  
+}
+
+@layer utilities{
+    .container{
+        margin: auto;
+    }
+}
